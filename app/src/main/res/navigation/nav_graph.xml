@@ -1,0 +1,93 @@
+<?xml version="1.0" encoding="utf-8"?>
+<navigation xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@+id/nav_graph"
+    app:startDestination="@id/splashFragment">
+
+    <fragment
+        android:id="@+id/splashFragment"
+        android:name="com.cibertec.kunanpaws.ui.auth.SplashFragment"
+        tools:layout="@layout/fragment_splash">
+        <action android:id="@+id/action_splash_to_login"
+            app:destination="@id/loginFragment"
+            app:popUpTo="@id/nav_graph" app:popUpToInclusive="true" />
+        <action android:id="@+id/action_splash_to_explorer"
+            app:destination="@id/explorerFragment"
+            app:popUpTo="@id/nav_graph" app:popUpToInclusive="true" />
+        <action android:id="@+id/action_splash_to_shelterDashboard"
+            app:destination="@id/shelterDashboardFragment"
+            app:popUpTo="@id/nav_graph" app:popUpToInclusive="true" />
+    </fragment>
+
+    <fragment
+        android:id="@+id/loginFragment"
+        android:name="com.cibertec.kunanpaws.ui.auth.LoginFragment"
+        tools:layout="@layout/fragment_login">
+        <action android:id="@+id/action_login_to_register"
+            app:destination="@id/registerFragment" />
+        <action android:id="@+id/action_login_to_explorer"
+            app:destination="@id/explorerFragment"
+            app:popUpTo="@id/loginFragment" app:popUpToInclusive="true" />
+        <action android:id="@+id/action_login_to_shelterDashboard"
+            app:destination="@id/shelterDashboardFragment"
+            app:popUpTo="@id/loginFragment" app:popUpToInclusive="true" />
+    </fragment>
+
+    <fragment
+        android:id="@+id/registerFragment"
+        android:name="com.cibertec.kunanpaws.ui.auth.RegisterFragment"
+        tools:layout="@layout/fragment_register">
+        <action android:id="@+id/action_register_to_explorer"
+            app:destination="@id/explorerFragment"
+            app:popUpTo="@id/loginFragment" app:popUpToInclusive="true" />
+        <action android:id="@+id/action_register_to_shelterDashboard"
+            app:destination="@id/shelterDashboardFragment"
+            app:popUpTo="@id/loginFragment" app:popUpToInclusive="true" />
+    </fragment>
+
+    <fragment
+        android:id="@+id/explorerFragment"
+        android:name="com.cibertec.kunanpaws.ui.explorer.ExplorerFragment"
+        tools:layout="@layout/fragment_explorer">
+        <action android:id="@+id/action_explorer_to_refugeDetail"
+            app:destination="@id/refugeDetailFragment" />
+        <action android:id="@+id/action_explorer_to_userProfile"
+            app:destination="@id/userProfileFragment" />
+    </fragment>
+
+    <fragment
+        android:id="@+id/refugeDetailFragment"
+        android:name="com.cibertec.kunanpaws.ui.explorer.RefugeDetailFragment"
+        tools:layout="@layout/fragment_refuge_detail">
+        <action android:id="@+id/action_refugeDetail_to_petDetail"
+            app:destination="@id/petDetailFragment" />
+        <!-- FIX: action directa para donar al refugio (sin pasar por petDetail) -->
+        <action android:id="@+id/action_refugeDetail_to_donation"
+            app:destination="@id/donationFragment" />
+    </fragment>
+
+    <fragment
+        android:id="@+id/petDetailFragment"
+        android:name="com.cibertec.kunanpaws.ui.explorer.PetDetailFragment"
+        tools:layout="@layout/fragment_pet_detail">
+        <action android:id="@+id/action_petDetail_to_donation"
+            app:destination="@id/donationFragment" />
+    </fragment>
+
+    <fragment
+        android:id="@+id/donationFragment"
+        android:name="com.cibertec.kunanpaws.ui.explorer.DonationFragment"
+        tools:layout="@layout/fragment_donation" />
+
+    <fragment
+        android:id="@+id/userProfileFragment"
+        android:name="com.cibertec.kunanpaws.ui.explorer.UserProfileFragment"
+        tools:layout="@layout/fragment_user_profile" />
+
+    <fragment
+        android:id="@+id/shelterDashboardFragment"
+        android:name="com.cibertec.kunanpaws.ui.shelter.ShelterDashboardFragment"
+        tools:layout="@layout/fragment_shelter_dashboard" />
+
+</navigation>

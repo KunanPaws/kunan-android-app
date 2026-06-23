@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string-array name="pet_gender_options">
+        <item>M</item>
+        <item>H</item>
+    </string-array>
+
+    <string-array name="pet_size_options">
+        <item>Pequeño</item>
+        <item>Mediano</item>
+        <item>Grande</item>
+    </string-array>
+
+    <string-array name="pet_health_options">
+        <item>Vacunado</item>
+        <item>No Vacunado</item>
+        <item>Óptima</item>
+        <item>Regular</item>
+        <item>Baja</item>
+    </string-array>
+</resources>

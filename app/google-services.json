@@ -1,0 +1,47 @@
+{
+  "project_info": {
+    "project_number": "297921639195",
+    "project_id": "kunanpaws2",
+    "storage_bucket": "kunanpaws2.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:297921639195:android:670cb852e221af83cb19be",
+        "android_client_info": {
+          "package_name": "com.cibertec.kunanpaws"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "297921639195-q9n7uao46tkmu1o3bjf9qdlp9to1eco2.apps.googleusercontent.com",
+          "client_type": 1,
+          "android_info": {
+            "package_name": "com.cibertec.kunanpaws",
+            "certificate_hash": "585db9d97511b8232fed06858b60ea6a8af53377"
+          }
+        },
+        {
+          "client_id": "297921639195-ch3i3kl4vb09lb8pgpoh3jliomrt4tpb.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBg-idKMeilCv5-X3dnQBK3q66xh8PZTLw"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "297921639195-ch3i3kl4vb09lb8pgpoh3jliomrt4tpb.apps.googleusercontent.com",
+              "client_type": 3
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

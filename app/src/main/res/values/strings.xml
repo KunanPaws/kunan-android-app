@@ -1,0 +1,128 @@
+<resources>
+    <!-- TODO: Remove or change this placeholder text -->
+    <string name="hello_blank_fragment">Hello blank fragment</string>
+    <string name="default_web_client_id">297921639195-q9n7uao46tkmu1o3bjf9qdlp9to1eco2.apps.googleusercontent.com</string>
+    <!-- ===== APP ===== -->
+    <string name="app_name">KunanPaws</string>
+    <string name="app_tagline">Conecta, adopta y apoya</string>
+    <string name="label_cargando">Cargando…</string>
+    <!-- ===== SPLASH ===== -->
+    <string name="btn_comenzar">Comenzar</string>
+
+    <!-- ===== LOGIN ===== -->
+    <string name="tab_persona">Persona</string>
+    <string name="tab_refugio">Refugio</string>
+    <string name="hint_correo">Correo electrónico</string>
+    <string name="hint_contrasena">Contraseña</string>
+    <string name="btn_ingresar">Ingresar</string>
+    <string name="link_olvide_contrasena">¿Olvidaste tu contraseña?</string>
+    <string name="label_o_ingresa_con">O ingresa con</string>
+    <string name="btn_google">Google</string>
+    <string name="link_crear_cuenta">¿No tienes cuenta? Regístrate</string>
+
+    <!-- ===== LISTA REFUGIOS ===== -->
+    <string name="screen_refugios_cercanos">Refugios Cercanos</string>
+    <string name="hint_buscar_distrito">Buscar distrito…</string>
+    <string name="label_ubicacion_actual">Ubicación actual</string>
+    <string name="btn_visitar_perfil">Visitar perfil</string>
+    <string name="label_peluditos">peluditos</string>
+    <!-- Plurales -->
+    <plurals name="plural_animalitos">
+        <item quantity="one">%d animalito</item>
+        <item quantity="other">%d animalitos</item>
+    </plurals>
+
+    <!-- ===== PERFIL REFUGIO ===== -->
+    <string name="btn_donar_refugio">Donar al refugio</string>
+    <string name="label_peluditos_adopcion">Peluditos en adopción</string>
+    <string name="label_verificado">Refugio verificado</string>
+
+    <!-- ===== PERFIL ANIMAL ===== -->
+    <string name="label_refugio">Refugio</string>
+    <string name="label_sexo">Sexo</string>
+    <string name="label_tamano">Tamaño</string>
+    <string name="label_salud">Salud</string>
+    <string name="label_historia">Historia</string>
+    <string name="btn_apadrinar">Apadrinar</string>
+    <string name="btn_adoptar">Adoptar</string>
+    <!-- Valores chip -->
+    <string name="chip_macho">Macho</string>
+    <string name="chip_hembra">Hembra</string>
+    <string name="chip_pequeno">Pequeño</string>
+    <string name="chip_mediano">Mediano</string>
+    <string name="chip_grande">Grande</string>
+    <string name="chip_vacunado">Vacunado</string>
+    <string name="chip_castrado">Castrado</string>
+    <string name="chip_desparasitado">Desparasitado</string>
+
+    <!-- ===== DONACIÓN ===== -->
+    <string name="screen_apoyar_a">Apoyar a %s</string>
+    <string name="label_monto_sugerido">Monto sugerido o libre</string>
+    <string name="label_todo_suma">¡Todo suma! Puedes donar desde 1 sol 🐾</string>
+    <string name="hint_monto">S/ 1.00</string>
+    <string name="label_metodo_pago">Método de pago</string>
+    <string name="btn_yape">Yape</string>
+    <string name="btn_plin">Plin</string>
+    <string name="label_yape_instruccion">Yape a nombre de %s</string>
+    <string name="btn_subir_voucher">Ya hice el pago, subir voucher</string>
+    <string name="msg_voucher_enviado">¡Voucher enviado! Gracias por tu apoyo 🐾</string>
+    <string name="monto_1">S/ 1</string>
+    <string name="monto_5">S/ 5</string>
+    <string name="monto_20">S/ 20</string>
+
+    <!-- ===== PERFIL PERSONA ===== -->
+    <string name="screen_mi_perfil">Mi Perfil</string>
+    <string name="label_mis_aportes">Mis Aportes</string>
+    <string name="label_tramites_adopcion">Trámites Adopción</string>
+    <string name="btn_cerrar_sesion">Cerrar Sesión</string>
+    <string name="estado_en_revision">En revisión</string>
+    <string name="estado_aprobado">Aprobado</string>
+    <string name="estado_rechazado">Rechazado</string>
+    <string name="label_mascota">Mascota: %s</string>
+
+    <!-- ===== PANEL REFUGIO ===== -->
+    <string name="screen_panel_refugio">Panel de Administración</string>
+    <string name="label_recaudado">Recaudado</string>
+    <string name="label_en_adopcion">En adopción</string>
+    <string name="btn_anadir_peludito">Añadir Nuevo Peludito</string>
+    <string name="label_mis_animalitos">Mis Animalitos</string>
+    <string name="btn_editar">Editar</string>
+    <string name="label_recaudado_mes">S/ %s recaudados este mes</string>
+
+    <!-- ===== ERRORES / ESTADOS VACÍOS ===== -->
+    <string name="error_campo_vacio">Este campo es obligatorio</string>
+    <string name="error_correo_invalido">Ingresa un correo válido</string>
+    <string name="error_contrasena_corta">Mínimo 6 caracteres</string>
+    <string name="error_monto_minimo">El monto mínimo es S/ 1.00</string>
+    <string name="error_red">Sin conexión. Verifica tu internet</string>
+    <string name="empty_refugios">No encontramos refugios en este distrito</string>
+    <string name="empty_animales">Este refugio aún no tiene peluditos registrados</string>
+    <string name="empty_aportes">Aún no has realizado aportes</string>
+    <string name="empty_adopciones">Aún no tienes trámites de adopción</string>
+
+    <!-- ===== NAVEGACIÓN ===== -->
+    <string name="nav_inicio">Inicio</string>
+    <string name="nav_refugios">Refugios</string>
+    <string name="nav_perfil">Perfil</string>
+
+    <!-- ===== CONTENT DESCRIPTIONS (accesibilidad) ===== -->
+    <string name="cd_foto_animal">Foto de %s</string>
+    <string name="cd_foto_refugio">Imagen del refugio %s</string>
+    <string name="cd_foto_perfil">Foto de perfil</string>
+    <string name="cd_icono_ubicacion">Ubicación</string>
+    <string name="cd_btn_volver">Volver</string>
+    <string name="estado_disponible">Disponible</string>
+    <string name="cd_btn_eliminar">Eliminar</string>
+
+    <string name="title_nuevo_integrante">Nuevo Integrante</string>
+    <string name="label_agregar_foto">+ Toca para agregar foto</string>
+    <string name="hint_nombre_peludito">Nombre del peludito</string>
+    <string name="hint_edad">Edad (ej. 2 meses)</string>
+    <string name="hint_sexo">Sexo</string>
+    <string name="hint_tamano_form">Tamaño</string>
+    <string name="hint_salud_form">Salud</string>
+    <string name="hint_historia_form">Historia del peludito</string>
+    <string name="btn_guardar_peludito">Guardar Peludito</string>
+
+
+</resources>

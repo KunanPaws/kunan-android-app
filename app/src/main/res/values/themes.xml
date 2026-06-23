@@ -1,0 +1,92 @@
+<resources xmlns:tools="http://schemas.android.com/tools">
+
+    <style name="Base.Theme.KunanPaws" parent="Theme.Material3.DayNight.NoActionBar">
+
+        <!-- Brand -->
+        <item name="colorPrimary">@color/kunan_green</item>
+        <item name="colorPrimaryVariant">@color/kunan_green_dark</item>
+        <item name="colorOnPrimary">@color/text_on_primary</item>
+        <item name="colorSecondary">@color/kunan_green_light</item>
+        <item name="colorOnSecondary">@color/kunan_green_dark</item>
+
+        <!-- Superficies -->
+        <item name="colorSurface">@color/bg_card</item>
+        <item name="colorOnSurface">@color/text_primary</item>
+        <item name="android:colorBackground">@color/bg_primary</item>
+        <item name="colorOnBackground">@color/text_primary</item>
+
+        <!-- Error -->
+        <item name="colorError">@color/error</item>
+        <item name="colorOnError">@color/text_on_primary</item>
+
+        <!-- Status / Nav bar -->
+        <item name="android:statusBarColor">@color/kunan_green_dark</item>
+        <item name="android:windowLightStatusBar" tools:targetApi="23">false</item>
+        <item name="android:navigationBarColor">@color/bg_primary</item>
+
+        <!-- Shapes -->
+        <item name="shapeAppearanceSmallComponent">@style/Shape.KunanPaws.Small</item>
+        <item name="shapeAppearanceMediumComponent">@style/Shape.KunanPaws.Medium</item>
+        <item name="shapeAppearanceLargeComponent">@style/Shape.KunanPaws.Large</item>
+
+    </style>
+
+    <style name="Theme.KunanPaws" parent="Base.Theme.KunanPaws" />
+
+    <!-- Splash (fondo verde completo) -->
+    <style name="Theme.KunanPaws.Splash" parent="Base.Theme.KunanPaws">
+        <item name="android:statusBarColor">@color/kunan_green</item>
+        <item name="android:navigationBarColor">@color/kunan_green</item>
+        <item name="android:windowBackground">@color/kunan_green</item>
+    </style>
+
+    <!-- Shapes -->
+    <style name="Shape.KunanPaws.Small" parent="ShapeAppearance.Material3.SmallComponent">
+        <item name="cornerFamily">rounded</item>
+        <item name="cornerSize">8dp</item>
+    </style>
+
+    <style name="Shape.KunanPaws.Medium" parent="ShapeAppearance.Material3.MediumComponent">
+        <item name="cornerFamily">rounded</item>
+        <item name="cornerSize">12dp</item>
+    </style>
+
+    <style name="Shape.KunanPaws.Large" parent="ShapeAppearance.Material3.LargeComponent">
+        <item name="cornerFamily">rounded</item>
+        <item name="cornerSize">20dp</item>
+    </style>
+
+    <!-- Botón primario -->
+    <style name="Widget.KunanPaws.Button.Primary" parent="Widget.Material3.Button">
+        <item name="backgroundTint">@color/kunan_green</item>
+        <item name="android:textColor">@color/text_on_green</item>
+        <item name="cornerRadius">12dp</item>
+        <item name="android:paddingTop">14dp</item>
+        <item name="android:paddingBottom">14dp</item>
+        <item name="android:textSize">15sp</item>
+    </style>
+
+    <!-- Botón outline -->
+    <style name="Widget.KunanPaws.Button.Outline" parent="Widget.Material3.Button.OutlinedButton">
+        <item name="strokeColor">@color/kunan_green</item>
+        <item name="android:textColor">@color/kunan_green</item>
+        <item name="cornerRadius">12dp</item>
+        <item name="android:paddingTop">14dp</item>
+        <item name="android:paddingBottom">14dp</item>
+        <item name="android:textSize">15sp</item>
+    </style>
+
+    <!-- Botón destructivo -->
+    <style name="Widget.KunanPaws.Button.Destructive" parent="Widget.Material3.Button.TextButton">
+        <item name="android:textColor">@color/error</item>
+        <item name="android:textSize">15sp</item>
+    </style>
+
+    <!-- Card -->
+    <style name="Widget.KunanPaws.Card" parent="Widget.Material3.CardView.Elevated">
+        <item name="cardCornerRadius">16dp</item>
+        <item name="cardElevation">2dp</item>
+        <item name="cardBackgroundColor">@color/bg_card</item>
+    </style>
+
+</resources>

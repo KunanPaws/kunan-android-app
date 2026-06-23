@@ -1,0 +1,55 @@
+# Gradle
+.gradle/
+build/
+*/build/
+
+# Local configuration
+local.properties
+
+# Android Studio
+.idea/
+*.iml
+
+# Logs
+*.log
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Keystore files (no subir claves)
+*.jks
+*.keystore
+
+# APKs y AABs generados
+*.apk
+*.aab
+
+# Capturas y archivos temporales
+captures/
+
+# Kotlin
+.kotlin/
+
+# Caches
+.externalNativeBuild/
+.cxx/
+
+# Firebase / Google Services (opcional)
+# Si tu proyecto es público y no quieres exponer configuraciones:
+# google-services.json
+
+# Archivos de configuración locales
+.idea/caches/
+.idea/libraries/
+.idea/modules.xml
+.idea/workspace.xml
+.idea/navEditor.xml
+.idea/assetWizardSettings.xml
+
+# NDK
+obj/
+
+# Archivos temporales
+*.tmp
+*.temp
